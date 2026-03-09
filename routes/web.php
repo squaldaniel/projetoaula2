@@ -8,6 +8,13 @@ Route::get('/', [
 Route::post('/', [
     App\Http\Controllers\StartFlowController::class, 'save'
     ]);
+Route::get('/listar', [
+    App\Http\Controllers\StartFlowController::class, 'listar'
+    ]);
+Route::get('/edit/{id}', [
+    App\Http\Controllers\StartFlowController::class, 'edit'
+    ]);
+
 
 Auth::routes();
 
